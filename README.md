@@ -10,8 +10,6 @@
 
 To elevate the artifact to an industry-standard level, I'm replacing hard-coded transformations with modular code, upgrading texture resolutions, implementing realistic lighting and shadows, and refining camera navigation and starting perspectives. Shifting my focus from low-level OpenGL boilerplate to higher-level visual design and user interaction has been a rewarding challenge, teaching me how to balance technical execution with creative presentation. By mastering new graphics toolsets and structuring the codebase for future adaptability, I strengthened both my computational graphics skills and my broader software engineering growth, resulting in a far more polished, immersive ePortfolio showcase.
 
-* **Source Code:** [View OpenGL 3D Scene Code](https://github.com/kemchan28/kemchan28.github.io/tree/main/projects/opengl-desk-scene)
-
   <h1>Algorithms & Data Structures</h1>
   For my CS 499 Algorithms and Data Structures enhancement, I redesigned the core service layer of my CS 320 Java application (ContactService, AppointmentService, and TaskService) to eliminate inefficient 
 𝑂(𝑛)
@@ -29,15 +27,10 @@ O(1) undo/redo state history.
 
 Developing these enhancements required balancing asymptotic runtime gains against memory overhead and structural synchronization constraints, directly aligning with my capstone goal of applying computer science theory to build scalable computing solutions. Keeping dual indexes synchronized during mutations—such as pruning stale trie branches without breaking shared first/last names or maintaining heap and map invariants during undo/redo transitions—sharpened my ability to manage state complexity and edge cases. To empirically verify the reliability of these algorithmic upgrades, I expanded the JUnit 5 test suite to cover boundary conditions like multi-slot rescheduling and prefix collisions, achieving 97.4% model coverage and 91.1% overall project coverage while transforming a basic CRUD backend into a scalable, high-performance service layer.
 
-* **Source Code:** [View Java Service Layer & JUnit Tests](https://github.com/kemchan28/kemchan28.github.io/tree/main/projects/java-service-layer)
-
-
   <h1>Databases</h1> 
   For my CS 499 Databases enhancement, I upgraded the data layer of my CS 340 Grazioso Salvare Animal Rescue Dashboard—a full-stack Python, Plotly Dash, and MongoDB web application built to filter and visualize Austin Animal Center data for search-and-rescue candidate dogs. While the original version handled basic CRUD operations, it treated MongoDB as a flat repository and relied on client-side Pandas processing for filtering and aggregation. To transform this into a scalable, production-grade database architecture, I implemented three integrated enhancements: collection-level $jsonSchema validation paired with Python query sanitization to enforce data integrity and prevent NoSQL injection; compound ESR (Equality, Sort, Range) and 2dsphere geospatial indexes to eliminate full collection scans; and native server-side MongoDB aggregation pipelines to replace heavy client-side Pandas analytics with lightweight, pre-aggregated JSON payloads.
 
 Approaching this project with a database engineering mindset taught me how significantly performance, security, and scalability improve when computational responsibilities are pushed down into the database engine itself. Designing an optimal compound index order that supported multiple rescue-filter presets without redundancy—while auditing legacy records to comply with strict schema rules—challenged me to carefully evaluate space-time trade-offs and validate query plans using .explain(). Directly aligning with my capstone outcomes in algorithmic design, industry-standard computing practices, and security-first architecture, these upgrades turned a basic CRUD prototype into an efficient, secure, and responsive data-driven application.
-
-* **Source Code:** [View MongoDB & Dash Application Code](https://github.com/kemchan28/kemchan28.github.io/tree/main/projects/grazioso-dashboard)
 
 </body>
 </html>
