@@ -10,7 +10,7 @@ This artifact is an interactive 3D scene built in OpenGL for my CS 330: Computat
 
 To elevate the artifact to an industry-standard level, I'm replacing hard-coded transformations with modular code, upgrading texture resolutions, implementing realistic lighting and shadows, and refining camera navigation and starting perspectives. Shifting my focus from low-level OpenGL boilerplate to higher-level visual design and user interaction has been a rewarding challenge, teaching me how to balance technical execution with creative presentation. By mastering new graphics toolsets and structuring the codebase for future adaptability, I strengthened both my computational graphics skills and my broader software engineering growth, resulting in a far more polished, immersive ePortfolio showcase.
 
-* **Source Code & Release:** [View Enhancement 1 Release (CS 330 OpenGL Scene)](https://github.com/kemchan28/kemchan28.github.io/releases/tag/<your-enhancement-1-tag>)
+https://github.com/kemchan28/kemchan28.github.io/releases/tag/Enhancement_1
 
 <h1>Algorithms & Data Structures</h1>
 For my CS 499 Algorithms and Data Structures enhancement, I redesigned the core service layer of my CS 320 Java application (ContactService, AppointmentService, and TaskService) to eliminate inefficient 
