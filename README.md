@@ -36,5 +36,7 @@ https://github.com/kemchan28/kemchan28.github.io/releases/tag/Enhancement_2
 
 Approaching this project with a database engineering mindset taught me how significantly performance, security, and scalability improve when computational responsibilities are pushed down into the database engine itself. Designing an optimal compound index order that supported multiple rescue-filter presets without redundancy—while auditing legacy records to comply with strict schema rules—challenged me to carefully evaluate space-time trade-offs and validate query plans using .explain(). Directly aligning with my capstone outcomes in algorithmic design, industry-standard computing practices, and security-first architecture, these upgrades turned a basic CRUD prototype into an efficient, secure, and responsive data-driven application.
 
+https://github.com/kemchan28/kemchan28.github.io/releases/tag/Enhancement_3
+
 </body>
 </html>
