@@ -1,11 +1,5 @@
 # Welcome to my Homepage
 
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-</head>
-<body>
-
 I am Kemheng Chan Jr., a Computer Science graduate focused on backend software engineering, algorithmic optimization, and scalable database architecture. This ePortfolio highlights my growth across three core CS 499 capstone enhancements—covering modular 3D graphics in OpenGL, high-performance Java data structures backed by 90%+ JUnit 5 test coverage, and secure, server-side MongoDB analytics—demonstrating my commitment to building maintainable, efficient, and user-focused software solutions.
 
 * **Professional Self-Assessment:** [Download Professional Self-Assessment (.docx)](./Professional%20Self%20Assessment.docx)
@@ -64,5 +58,3 @@ Approaching this project with a database engineering mindset taught me how signi
 
 * **Source Code & Release:** [View Enhancement 3 – Databases](https://github.com/kemchan28/kemchan28.github.io/releases/tag/Enhancement_3)
 
-</body>
-</html>
